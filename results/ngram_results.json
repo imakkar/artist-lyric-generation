@@ -1,0 +1,22 @@
+{
+  "Coldplay": {
+    "perplexity": 1572.4534622131057,
+    "sample_generation": "i remember when"
+  },
+  "Drake": {
+    "perplexity": 5520.325256503447,
+    "sample_generation": "i remember when you forget thats me on these niggas need to just balance my own"
+  },
+  "Kendrick Lamar": {
+    "perplexity": 7102.9852624002415,
+    "sample_generation": "i remember when i park it rev up your ears he bout to murder this murder that and this got ta acceptwhen i"
+  },
+  "Taylor Swift": {
+    "perplexity": 2618.338408204821,
+    "sample_generation": "i remember when you were romeo i was trying so hard not to get into his car i keep him forever like a"
+  },
+  "The Weeknd": {
+    "perplexity": 2174.5802624425705,
+    "sample_generation": "i remember when i drive on a daily they watch you dance take you as you are holding back every time in my"
+  }
+}
