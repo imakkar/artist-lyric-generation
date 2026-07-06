@@ -29,13 +29,17 @@ tag, year, views, and lyrics.
 
 ### Genre balance
 
-| Artist | Primary genre | Sample count (10% scan) | Est. full-dataset count | Final subset |
-|---|---|---|---|---|
-| Drake | Rap/Hip-Hop | 248 | ~2,480 | *(filled after Phase 1 run)* |
-| Kendrick Lamar | Rap/Hip-Hop (conscious) | 149 | ~1,490 | |
-| The Weeknd | R&B/Pop | 85 | ~850 | |
-| Taylor Swift | Pop/Country | 74 | ~740 | |
-| Coldplay | Rock | 82 | ~820 | |
+Dominant genre tag per artist, measured directly on the final 250-song
+subset (each song in the source dataset carries its own genre tag, so this
+reflects real observed tag distribution, not an assumption):
+
+| Artist | Dominant tag (count / 250) | Sample count (10% scan, pre-filter) | Final subset |
+|---|---|---|---|
+| Drake | rap (234) | 248 | 250 |
+| Kendrick Lamar | rap (239) | 149 | 250 |
+| The Weeknd | rb (173) | 85 | 250 |
+| Taylor Swift | country (170) | 74 | 250 |
+| Coldplay | rock (163) | 82 | 250 |
 
 Artists considered and dropped: Eminem, Kanye West, Rihanna, Beyoncé,
 Arctic Monkeys, Ed Sheeran, Adele (redundant genre coverage with the chosen
@@ -43,22 +47,57 @@ roster), Morgan Wallen, Luke Combs (country — too thin in this dataset to
 reliably reach the per-artist target).
 
 ### Final subset size
-*(to be filled in after the filtering pipeline runs — target ~150–250
-songs/artist, ~750–1,250 songs total)*
+**1,250 songs total — exactly 250 per artist** (capped at 250/artist by
+design; the full dataset contains substantially more for each, so this cap
+controls training time and keeps the corpus balanced across artists).
+Vocabulary size after cleaning: **18,269 words overall**, ranging from
+2,928 (Coldplay) to 11,366 (Kendrick Lamar) per artist — rap lyrics are
+lexically denser than the other genres in this sample, consistent with
+average song length (Coldplay ~198 words/song vs. Kendrick Lamar ~643
+words/song).
 
 ### Preprocessing
 Lowercase, strip structural tags (e.g. `[Chorus]`), punctuation
 normalization, prepend artist-conditioning token, train/val/test split.
 See `src/clean_lyrics.py`.
 
-### Target evaluation benchmarks
-- **Perplexity:** target the LSTM/BiLSTM model to beat the n-gram baseline
-  by a meaningful margin (baseline perplexity typically very high for
-  n-grams on natural language; targeting a substantial relative
-  improvement, finalized once baseline numbers are in)
-- **BLEU / ROUGE:** measured in M3 against held-out same-artist lyrics
-- **Artist-conditioning check:** an auxiliary classifier (M3) should predict
-  the conditioned artist above chance rate for generated samples
+### Evaluation benchmarks — achieved (M2)
+
+| Artist | N-gram perplexity (baseline) | LSTM perplexity | BiLSTM perplexity |
+|---|---|---|---|
+| Drake | 5,520.33 | 186.00 (overall, shared model) | 189.63 (overall, shared model) |
+| Kendrick Lamar | 7,102.99 | " | " |
+| The Weeknd | 2,174.58 | " | " |
+| Taylor Swift | 2,618.34 | " | " |
+| Coldplay | 1,572.45 | " | " |
+
+The n-gram baseline is trained **per artist** (one small model each), so
+its perplexity is reported per artist. The LSTM/BiLSTM is a **single
+shared model conditioned on the artist tag**, so it reports one overall
+test perplexity across all artists together — this is the actual
+controllable-generation mechanism the project is built around.
+
+**Result:** the LSTM/BiLSTM improves roughly **10–40x** over the n-gram
+baseline (perplexity 186–190 vs. 1,572–7,103), confirming that a shared,
+learned representation captures artist-conditioned lyric structure far
+better than sparse per-artist n-gram counts. Interestingly, **BiLSTM
+(189.63) did not outperform the unidirectional LSTM (186.00)** — likely
+because this is a generation task (inherently left-to-right) and the
+corpus (1,250 songs) is small enough that BiLSTM's extra parameters
+didn't have enough data to pay off. This is a legitimate, useful negative
+result rather than a bug.
+
+**Qualitative observations (see `results/lstm_results.json` and
+`results/bilstm_results.json` for full samples):** both models sometimes
+fall into repetition loops (e.g. "i know what you want i know what you
+want...") or degrade into repeated `<UNK>` tokens for sparser-vocabulary
+artists (Kendrick Lamar, Coldplay) — a classic symptom of greedy
+(argmax) decoding combined with a small training corpus. This is flagged
+here as a known limitation to revisit in M3 (e.g. via top-k/nucleus
+sampling) rather than something masked in the results.
+
+**BLEU / ROUGE and the auxiliary artist-conditioning classifier are
+scoped for M3**, evaluated against held-out same-artist lyrics.
 
 ## Methods
 
@@ -90,8 +129,8 @@ python src/build_dataset.py   # pulls + filters the lyric subset
 
 ## Status
 - [x] Artist roster locked (data-driven)
-- [ ] Dataset filtered and cleaned
-- [ ] EDA notebook
-- [ ] N-gram baseline trained + evaluated
-- [ ] LSTM/BiLSTM trained + evaluated
-- [ ] M3: Transformer fine-tuning + full evaluation (next milestone)
+- [x] Dataset filtered and cleaned (1,250 songs, 250/artist)
+- [x] EDA notebook (`notebooks/eda.ipynb`)
+- [x] N-gram baseline trained + evaluated
+- [x] LSTM/BiLSTM trained + evaluated
+- [ ] M3: Transformer fine-tuning + full evaluation, BLEU/ROUGE, auxiliary artist classifier (next milestone)

@@ -15,3 +15,6 @@ data/raw/
 *.pt
 *.bin
 models/checkpoints/
+
+# Verbose training logs (Keras progress bars produce multi-MB files)
+results/*.log
