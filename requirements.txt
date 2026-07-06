@@ -1,0 +1,8 @@
+datasets
+pandas
+numpy
+nltk
+tensorflow
+matplotlib
+seaborn
+tqdm

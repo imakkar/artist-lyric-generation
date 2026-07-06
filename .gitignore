@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+venv/
+.env
+
+# Raw/large data -- never commit, only the filtered subset in data/processed/
+data/raw/
+*.csv.gz
+
+# Model checkpoints -- too large for git
+*.h5
+*.keras
+*.pt
+*.bin
+models/checkpoints/
