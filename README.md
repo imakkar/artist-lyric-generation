@@ -133,4 +133,24 @@ python src/build_dataset.py   # pulls + filters the lyric subset
 - [x] EDA notebook (`notebooks/eda.ipynb`)
 - [x] N-gram baseline trained + evaluated
 - [x] LSTM/BiLSTM trained + evaluated
-- [ ] M3: Transformer fine-tuning + full evaluation, BLEU/ROUGE, auxiliary artist classifier (next milestone)
+- [x] M3: BLEU/ROUGE evaluation (`src/eval_bleu_rouge.py`)
+- [x] M3: Auxiliary artist-conditioning classifier (`src/eval_artist_classifier.py`)
+- [x] M3: Vocabulary-size ablation study (`src/ablation_vocab_size.py`)
+- [ ] M4: Transformer (GPT-2 small) fine-tuning + final evaluation (next milestone)
+
+## Milestone 3 Results Summary
+
+| Metric | LSTM | BiLSTM |
+|---|---|---|
+| Perplexity | 186.00 | 189.63 |
+| Overall BLEU | 0.0087 | 0.0025 |
+| ROUGE-1 (avg across artists) | 0.0959 | 0.1338 |
+| Artist-recognition rate | 18% | 27% |
+
+An ablation study testing a larger LSTM vocabulary (16,200 vs. 8,000 words)
+found it eliminates `<UNK>`-token collapse entirely (177 → 0 tokens across
+25 samples) but nearly doubles perplexity (186 → 370) and has a mixed
+effect on artist recognizability (improves 3 of 5 artists, hurts 2). Full
+methodology, error analysis, and discussion are in the Milestone 3 report
+(submitted separately as a PDF per course requirements, not included in
+this repo).
