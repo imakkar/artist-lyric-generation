@@ -1,0 +1,130 @@
+{
+  "vocab_size": 16200,
+  "perplexity": 369.62914945769774,
+  "baseline_perplexity": 185.99912680056192,
+  "unk_counts": {
+    "baseline": 177,
+    "ablation": 0
+  },
+  "samples": {
+    "Drake": [
+      {
+        "prompt": "ddddo that i got friends with money and i got",
+        "generated": "a lot of a couple of years and i got a lot of a nigga in the city of the"
+      },
+      {
+        "prompt": "its the ones that smoke blunts with ya see ya",
+        "generated": "bish ya bish ya bish ya bish ya bish ya bish ya bish ya bish ya bish ya bish ya"
+      },
+      {
+        "prompt": "i can see it in your eyes youre angry regret",
+        "generated": "your body you can see you i dont wanna be your face and you dont wanna be your face and"
+      },
+      {
+        "prompt": "since deleted i never commented on yeezus for my interview",
+        "generated": "to the people that i do to do this shit i do this shit is pointless i know i know"
+      },
+      {
+        "prompt": "young nigga preach preach preach preach preach preach preach young",
+        "generated": "nigga fuck it up this shit is the baddest i got it on my own shit i aint got it"
+      }
+    ],
+    "Kendrick Lamar": [
+      {
+        "prompt": "uh oh yall know what it is uh its that",
+        "generated": "pussy and patr\u00f3n make you feel alright pussy and patr\u00f3n thats alright do you know how you feel alright you"
+      },
+      {
+        "prompt": "these metamorphic supernatural forces dominate what i see a gemini",
+        "generated": "on your neck and i dont need a little bit in the air i can see you i know that"
+      },
+      {
+        "prompt": "alls my life i has to fight nigga alls my",
+        "generated": "life i can see you niggas know me i know i know i know i know i know i know"
+      },
+      {
+        "prompt": "i remember you was conflicted misusing your influence sometimes i",
+        "generated": "think you would have to be a little bit with you you think that you would never be there for"
+      },
+      {
+        "prompt": "nigga tell the world i\u2019m compton compton nigga i\u2019m compton",
+        "generated": "to the streets can you get to a rapper and i got a lot of a lot of a young"
+      }
+    ],
+    "The Weeknd": [
+      {
+        "prompt": "yeah ive been tryna call ive been on my own",
+        "generated": "i used to be on my own i want to you i know what you want me to do it"
+      },
+      {
+        "prompt": "canadian singer the weeknds fellow labelmate from xo records fellow",
+        "generated": "steam in the air of my head of the night with the weeknd the weeknd the weeknd the weeknd the"
+      },
+      {
+        "prompt": "got my fancy clothes and the candles lit dinners getting",
+        "generated": "high and im goin in the sky like a girl got a whole lotta city in the fall where do"
+      },
+      {
+        "prompt": "you know im already here wherever you are baby for",
+        "generated": "you you dont know what you want to do you want me to do you want me to do it"
+      },
+      {
+        "prompt": "i had a vision a vision of my nails in",
+        "generated": "the air i was a song you said to you and i did you belong with me you belong with"
+      }
+    ],
+    "Taylor Swift": [
+      {
+        "prompt": "i\u2019ve been counting days and i\u2019ve been being patient about",
+        "generated": "myself and i dont know what i know what i know i know i know i know i know i"
+      },
+      {
+        "prompt": "stumble up the porch step you sat down in the",
+        "generated": "air i can see you i know you were waiting for you i know you know what you got to"
+      },
+      {
+        "prompt": "hey dont write yourself off yet its only in your",
+        "generated": "eyes like you can do it when you are it all you can do it all you know what you"
+      },
+      {
+        "prompt": "i used to fly didnt matter where id been cause",
+        "generated": "i can go back to december all the time you ever been there in the air and i know that"
+      },
+      {
+        "prompt": "i walked through the door with you the air was",
+        "generated": "a little bit in a getaway car and i was gonna find a song and you know that you love"
+      }
+    ],
+    "Coldplay": [
+      {
+        "prompt": "let me go boys let me go push my boat",
+        "generated": "down to the best man i dont know if i dont wanna be your vibe bitch dont i dont wanna"
+      },
+      {
+        "prompt": "so i look in your direction but you pay me",
+        "generated": "to your face and i dont need you to do you but you dont need me you need me you"
+      },
+      {
+        "prompt": "its been seven hours and fifteen days since you took",
+        "generated": "me to the same abusing my life in the dark and i know i dont know if i dont know"
+      },
+      {
+        "prompt": "theres an old song coming on the radio overrun they",
+        "generated": "got a lot of a couple of years and i was a lot of a lot of a year and"
+      },
+      {
+        "prompt": "you see the world in black and white no color",
+        "generated": "i think of the future and i dont know what i do is i know i know i know i"
+      }
+    ]
+  },
+  "recognition_rate_overall": 0.21,
+  "recognition_rate_per_artist": {
+    "Drake": 0.1,
+    "Kendrick Lamar": 0.0,
+    "The Weeknd": 0.55,
+    "Taylor Swift": 0.15,
+    "Coldplay": 0.25
+  },
+  "baseline_recognition_rate_overall": 0.18
+}

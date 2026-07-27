@@ -1,0 +1,138 @@
+{
+  "classifier_real_lyrics_accuracy": 0.772,
+  "chance_baseline": 0.2,
+  "generation_recognition": {
+    "lstm": {
+      "Drake": {
+        "n": 20,
+        "recognized_as_correct_artist": 0,
+        "recognition_rate": 0.0,
+        "predicted_distribution": {
+          "Drake": 0,
+          "Kendrick Lamar": 0,
+          "The Weeknd": 5,
+          "Taylor Swift": 1,
+          "Coldplay": 14
+        }
+      },
+      "Kendrick Lamar": {
+        "n": 20,
+        "recognized_as_correct_artist": 2,
+        "recognition_rate": 0.1,
+        "predicted_distribution": {
+          "Drake": 0,
+          "Kendrick Lamar": 2,
+          "The Weeknd": 6,
+          "Taylor Swift": 1,
+          "Coldplay": 11
+        }
+      },
+      "The Weeknd": {
+        "n": 20,
+        "recognized_as_correct_artist": 6,
+        "recognition_rate": 0.3,
+        "predicted_distribution": {
+          "Drake": 0,
+          "Kendrick Lamar": 4,
+          "The Weeknd": 6,
+          "Taylor Swift": 0,
+          "Coldplay": 10
+        }
+      },
+      "Taylor Swift": {
+        "n": 20,
+        "recognized_as_correct_artist": 2,
+        "recognition_rate": 0.1,
+        "predicted_distribution": {
+          "Drake": 0,
+          "Kendrick Lamar": 1,
+          "The Weeknd": 7,
+          "Taylor Swift": 2,
+          "Coldplay": 10
+        }
+      },
+      "Coldplay": {
+        "n": 20,
+        "recognized_as_correct_artist": 8,
+        "recognition_rate": 0.4,
+        "predicted_distribution": {
+          "Drake": 0,
+          "Kendrick Lamar": 2,
+          "The Weeknd": 6,
+          "Taylor Swift": 4,
+          "Coldplay": 8
+        }
+      },
+      "overall": {
+        "recognition_rate": 0.18,
+        "n": 100
+      }
+    },
+    "bilstm": {
+      "Drake": {
+        "n": 20,
+        "recognized_as_correct_artist": 0,
+        "recognition_rate": 0.0,
+        "predicted_distribution": {
+          "Drake": 0,
+          "Kendrick Lamar": 1,
+          "The Weeknd": 5,
+          "Taylor Swift": 2,
+          "Coldplay": 12
+        }
+      },
+      "Kendrick Lamar": {
+        "n": 20,
+        "recognized_as_correct_artist": 2,
+        "recognition_rate": 0.1,
+        "predicted_distribution": {
+          "Drake": 0,
+          "Kendrick Lamar": 2,
+          "The Weeknd": 4,
+          "Taylor Swift": 2,
+          "Coldplay": 12
+        }
+      },
+      "The Weeknd": {
+        "n": 20,
+        "recognized_as_correct_artist": 8,
+        "recognition_rate": 0.4,
+        "predicted_distribution": {
+          "Drake": 0,
+          "Kendrick Lamar": 1,
+          "The Weeknd": 8,
+          "Taylor Swift": 4,
+          "Coldplay": 7
+        }
+      },
+      "Taylor Swift": {
+        "n": 20,
+        "recognized_as_correct_artist": 10,
+        "recognition_rate": 0.5,
+        "predicted_distribution": {
+          "Drake": 0,
+          "Kendrick Lamar": 0,
+          "The Weeknd": 3,
+          "Taylor Swift": 10,
+          "Coldplay": 7
+        }
+      },
+      "Coldplay": {
+        "n": 20,
+        "recognized_as_correct_artist": 7,
+        "recognition_rate": 0.35,
+        "predicted_distribution": {
+          "Drake": 0,
+          "Kendrick Lamar": 1,
+          "The Weeknd": 6,
+          "Taylor Swift": 6,
+          "Coldplay": 7
+        }
+      },
+      "overall": {
+        "recognition_rate": 0.27,
+        "n": 100
+      }
+    }
+  }
+}

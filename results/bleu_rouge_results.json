@@ -1,0 +1,1094 @@
+{
+  "lstm": {
+    "Coldplay": {
+      "n_songs": 20,
+      "bleu": 0.028444975931936317,
+      "rouge1_f": 0.14749999999999994,
+      "rougeL_f": 0.12249999999999998,
+      "generations": [
+        {
+          "prompt": "let me go boys let me go push my boat",
+          "reference": "from the highest cliff to the sea below rocks are waiting boys if rocks await swoop down from the sky",
+          "generated": "i dont know what you want i know what you want i know what you want i know what you"
+        },
+        {
+          "prompt": "so i look in your direction but you pay me",
+          "reference": "no attention do you i know you dont listen to me cause you say you see straight through me dont",
+          "generated": "to me and i know you know you know you know you know you know you know me nanananana you"
+        },
+        {
+          "prompt": "its been seven hours and fifteen days since you took",
+          "reference": "your love away i go out every night and sleep all day since you took your love away since youve",
+          "generated": "me to the sky and i know what i am i know what i love when i love you but"
+        },
+        {
+          "prompt": "theres an old song coming on the radio overrun they",
+          "reference": "got us let the garbage grow tell the kids stop feeling for the refugees \u2018cause theyre not like you and",
+          "generated": "<UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "you see the world in black and white no color",
+          "reference": "or light you think youll never get it right but youre wrong you might the sky could fall could fall",
+          "generated": "of the <UNK> of the <UNK> of the <UNK> of the <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "when i was a young boy i tried to listen",
+          "reference": "and i wanna feel like that little white shadows blink and miss them part of a system i am if",
+          "generated": "to the <UNK> of the <UNK> of the <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "oh no i see a spider web is tangled up",
+          "reference": "with me and i lost my head and thought of all the stupid things id said oh no whats this",
+          "generated": "your eyes and i can see you and i know you know you know you know you know me nanananana"
+        },
+        {
+          "prompt": "earth angel earth angel will you be mine my darling",
+          "reference": "dear love you all the time im just a fool a fool in love with you earth angel earth angel",
+          "generated": "that you know what you think about the <UNK> of the <UNK> of the <UNK> of the <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "under the great lone star try to work out where",
+          "reference": "you are in the silence of the sea i dont know where ive been in the future in the past",
+          "generated": "you are is your favorite song and you were trouble and the lights will ever ever been here for you"
+        },
+        {
+          "prompt": "call it magic call it true i call it magic",
+          "reference": "when im with you and i just got broken broken into two still i call it magic when im next",
+          "generated": "you are on your heart and i hope you think that you wanted to be a song you can see"
+        },
+        {
+          "prompt": "what the world needs now is love sweet love no",
+          "reference": "not just for some but for everyone yeah the world needs now some love sweet love thats the only thing",
+          "generated": "one of my life is a lot of people that was in the world and i know what i do"
+        },
+        {
+          "prompt": "the lights go out and i cant be saved tides",
+          "reference": "that i tried to swim against have brought me down upon my knees oh i beg i beg and plead",
+          "generated": "out of the crowd faces in the crowd will smile but i know places i know what i am i"
+        },
+        {
+          "prompt": "woo hoo woo hoo woo hoo woo hoo woo hoo",
+          "reference": "woo hoo woo hoo woo hoo turn your magic on umi shed say everything you wants a dream away an",
+          "generated": "woo hoo woo hoo woo hoo woo hoo woo hoo woo hoo woo hoo woo hoo woo hoo woo hoo"
+        },
+        {
+          "prompt": "for a second i was in control i had it",
+          "reference": "once i lost it though and all along the fire below would rise and i wish you could have let",
+          "generated": "all i know is a <UNK> of a <UNK> i was <UNK> and i was <UNK> and i was <UNK>"
+        },
+        {
+          "prompt": "so you lost your trust and you never should have",
+          "reference": "and you never should have but dont break your back if you ever hear this but dont answer that cause",
+          "generated": "a little bit a little bit a little bit a little bit a little bit a little bit a little"
+        },
+        {
+          "prompt": "when she was just a girl she expected the world",
+          "reference": "but it flew away from her reach so she ran away in her sleep and dreamed of paraparaparadise paraparaparadise paraparaparadise",
+          "generated": "like a <UNK> of a <UNK> of a <UNK> of a <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "look at the stars look how they shine for you",
+          "reference": "and everything you do yeah they were all yellow i came along i wrote a song for you and all",
+          "generated": "and i know what you are is the way you know what you do i do i do what you"
+        },
+        {
+          "prompt": "oh they say people come say people go this particular",
+          "reference": "diamond was extra special and though you might be gone and the world may not know still i see you",
+          "generated": "is a <UNK> of the <UNK> of the <UNK> of the <UNK> of the <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "are you missing something looking for something tired of everything",
+          "reference": "searching and struggling are you worried about it do you wanna talk about it oh youre gonna get it right",
+          "generated": "you know what you do i do i do i do i do i do i do this i dont"
+        },
+        {
+          "prompt": "under the great north star try to work out where",
+          "reference": "you are in the silence of the sea i dont know where ill be in the future in the past",
+          "generated": "the <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        }
+      ]
+    },
+    "Drake": {
+      "n_songs": 20,
+      "bleu": 0.002615011250825516,
+      "rouge1_f": 0.07452380952380953,
+      "rougeL_f": 0.06464285714285715,
+      "generations": [
+        {
+          "prompt": "ddddo that i got friends with money and i got",
+          "reference": "money too so we put it together and let you pick what to do and then we do it young",
+          "generated": "it i got a lot of my life i got a lot of my life i got a lot of"
+        },
+        {
+          "prompt": "its the ones that smoke blunts with ya see ya",
+          "reference": "picture now they wanna grab the guns and come and get ya its the ones that smoke blunts with ya",
+          "generated": "bish ya bish ya bish ya bish ya bish ya bish ya bish ya bish ya bish ya bish ya"
+        },
+        {
+          "prompt": "i can see it in your eyes youre angry regret",
+          "reference": "got shit on what youre feelin now mad cause he aint like me oh you mad cause nobody ever did",
+          "generated": "your face and i know you know you know you know me ohohoh you know me nanananana you know me"
+        },
+        {
+          "prompt": "since deleted i never commented on yeezus for my interview",
+          "reference": "portion of rolling stone they also took my cover from me last minute and ran the issue since deleted im",
+          "generated": "<UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "young nigga preach preach preach preach preach preach preach young",
+          "reference": "nigga preach preach preach preach preach preach preach im in miami i need to call up miss cassidy my name",
+          "generated": "girls and weather that i know you know i know i know all i know all i know is i"
+        },
+        {
+          "prompt": "i have to watch the road i swear that every",
+          "reference": "car that passes has you in it i can\u2019t believe we\u2019re finished my life is movin\u2019 fast the time will",
+          "generated": "time i get a lot of my life i got a lot of my life i got a lot of"
+        },
+        {
+          "prompt": "damn vo sounds like you got a lot of niggas",
+          "reference": "mad at you bruh guess thats what happens when uh you a rb diva tryna live a rappers life you",
+          "generated": "<UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "yo i wake up every morning shower gather my belongings",
+          "reference": "head to works i get some breakfast cause still a nigga yawning from the night before at the club i",
+          "generated": "on my <UNK> and i got a <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "sometimes i feel like lohan and hilary duff are the",
+          "reference": "only ones with enough to feel what im about to say in this song when they want you to be",
+          "generated": "<UNK> of the <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "this the record that my backpack underground fans get to",
+          "reference": "skippin back back southern town fans get to tippin chasin fat stacks runnin down grands and submission i dont back",
+          "generated": "<UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "uh yea get in my slick rick mode na mean",
+          "reference": "im a tell ya a story real quick look she got a saying theres no alice without the tin man",
+          "generated": "what i was like a <UNK> i was a <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "im the man in my city like biggie so haters",
+          "reference": "they probably cant stand him shouldve been part of the opera the way that i play in the phantom this",
+          "generated": "dont even know me im a <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "okay i just got back from another label meeting and",
+          "reference": "i aint what they looking for i aint what they looking for i aint really atlanta i aint really brooklyn",
+          "generated": "i got a lot of my life i got a lot of my life i got a lot of my"
+        },
+        {
+          "prompt": "i gotta make it out or move quickly cant allow",
+          "reference": "the past to restrict me but this time around they wont skip me i am the last hope dont hesitate",
+          "generated": "me i dont know if i dont know if i love you but i know i know i know i"
+        },
+        {
+          "prompt": "things have been so crazy and hectic i shoulda gotten",
+          "reference": "back by now but you know how much i wanted to make it its probably better anyhow so if you",
+          "generated": "a lot of <UNK> <UNK> i got a lot of my life i got a lot of my life i"
+        },
+        {
+          "prompt": "when a good thing goes bad its not the end",
+          "reference": "of the world its just the end of a world that you had with one girl and shes the reason",
+          "generated": "of the <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "shits all good the deal got signed and my splits",
+          "reference": "all good and these haters pretending that its all good say that shit in person man i wish yall would",
+          "generated": "<UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "lady you say i stay in the house til four",
+          "reference": "we dont even go out no more its always the same eh always complainin its obvious baby i guess you",
+          "generated": "times you came to the top of the gun you got me in the morning i got a lot of"
+        },
+        {
+          "prompt": "saukrates intro they say we killin em all all all",
+          "reference": "all hip hops newest and youngest acquisition if this was you i wonder what youd do in that position try",
+          "generated": "the money money money money money money money money money money fallin from the beach and the girls all the"
+        },
+        {
+          "prompt": "ladies and gentlemen we are now broadcastin live from london",
+          "reference": "england back then it was me plus you we us two did every single thing that we must do you",
+          "generated": "and <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        }
+      ]
+    },
+    "Kendrick Lamar": {
+      "n_songs": 20,
+      "bleu": 0.0029022661152914224,
+      "rouge1_f": 0.085,
+      "rougeL_f": 0.0775,
+      "generations": [
+        {
+          "prompt": "uh oh yall know what it is uh its that",
+          "reference": "compton\u2014ish woo chevy lights women you like husslin nights yeah rollin dice gangsta rights hood advice right chevy lights women",
+          "generated": "<UNK> and i know what i do is not a lot of people that i was <UNK> and i was"
+        },
+        {
+          "prompt": "these metamorphic supernatural forces dominate what i see a gemini",
+          "reference": "duality personalities always conflicted me oh but dont be scared of me girl i can explain i know its foreign",
+          "generated": "full of liquor and you dive in it pour up drank head shot drank sit down drank sit down drank"
+        },
+        {
+          "prompt": "alls my life i has to fight nigga alls my",
+          "reference": "life i\u2014 hard times like yah bad trips like yah nazareth im fucked up homie you fucked up but if",
+          "generated": "<UNK> <UNK> i got a <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "i remember you was conflicted misusing your influence sometimes i",
+          "reference": "did the same woman moaning if these walls could talk if these walls could talk if these walls could talk",
+          "generated": "was <UNK> by the <UNK> of the <UNK> i was <UNK> by the <UNK> of the <UNK> <UNK> i was"
+        },
+        {
+          "prompt": "nigga tell the world i\u2019m compton compton nigga i\u2019m compton",
+          "reference": "bigass condom motherfuck your problems make sure that you don\u2019t bring your man to my concert i want you to",
+          "generated": "<UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "its k dot uh yeah uh yeah i said philly",
+          "reference": "uh yeah uh yeah uh who say west coast niggas dont know anything about real hiphop im bout to give",
+          "generated": "my <UNK> <UNK> i got a <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "im more focused see im nothing like you new the",
+          "reference": "front lines thinking they hot cause they homies said they was a few times which is too many times of",
+          "generated": "<UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "when you see em what you tell em hi hater",
+          "reference": "hi hater when you see em what you tell em hi hater hi hater when you see em what you",
+          "generated": "you know what you do i do what you do i do what you do i do i do what"
+        },
+        {
+          "prompt": "parasites in my stomach keep me with a good feeling",
+          "reference": "yall gotta see how i\u2019m chillin once i park this luxury car hopping out feeling big as mutombo 20 on",
+          "generated": "of a new lover true colors true colors true colors true colors true colors true colors true colors true colors"
+        },
+        {
+          "prompt": "the hardest thing for me to do is to get",
+          "reference": "you to know me within sixteen bars thats the hardest thing who is k dot a young nigga from compton",
+          "generated": "your <UNK> <UNK> and <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "kendrick got me breathing with dragons i crack the egg",
+          "reference": "on you bastard why you step to the master like you sick with this i really do this shit you",
+          "generated": "in your basket you bastard im marilyn manson dont ask for what i was in the past and you can"
+        },
+        {
+          "prompt": "one two one two one two mm one two one",
+          "reference": "two one two one two turn the headphones up ali one two you mix with dre right hehehehehe turn the",
+          "generated": "two three three three two three two three three three three three three two three three three two three three"
+        },
+        {
+          "prompt": "kdot you know that hes hot i can do rhythm",
+          "reference": "hip hop i can do pop we talkin bout the black we talking bout the brown we talkin bout the",
+          "generated": "and the <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "sometimes i want to leave sometimes i want to cry",
+          "reference": "sometimes i hate to bear the truth sometimes i want to lie sometimes i want to school the youth sometimes",
+          "generated": "but i dont know if i love you but i love it but i love it but i love it"
+        },
+        {
+          "prompt": "i know a lot of people that smile in my",
+          "reference": "face but talk behind my back every time im gone so when they call my number i dont never pick",
+          "generated": "<UNK> and i know what i do is not a lot of people that i was in the studio i"
+        },
+        {
+          "prompt": "oh shit i need that i need that sloppy that",
+          "reference": "sloppy yo yo yo like a chevy in quicksand yeah that sloppy this feelin is unmatched this feelin is brought",
+          "generated": "i know you know i know you know you know you know you know you know you know you know"
+        },
+        {
+          "prompt": "reporting live compton california the good kid im tired of",
+          "reference": "doing it the same way gotta flip it before i ruin it make it all make sense before you put",
+          "generated": "the <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "you dont know what pain is you just fuck with",
+          "reference": "famous i dont know you i can tell your energy is dangerous you dont know how long it took to",
+          "generated": "me you can tell me how you feel like you know what you are is about to get it to"
+        },
+        {
+          "prompt": "blewell jeans moby dick stitching trigger finger itching to trouble",
+          "reference": "one of you niggas im daring one of you niggas to jump ima snatch you out pistol whip you then",
+          "generated": "<UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "these streets is jurassic cowards get asthmatic astronauts hover throughout",
+          "reference": "the atmosphere that the ghetto burb pull up on the curb whats up homie smoke a nigga then dip its",
+          "generated": "the <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        }
+      ]
+    },
+    "Taylor Swift": {
+      "n_songs": 20,
+      "bleu": 0.002511317820780375,
+      "rouge1_f": 0.09500000000000001,
+      "rougeL_f": 0.07750000000000003,
+      "generations": [
+        {
+          "prompt": "i\u2019ve been counting days and i\u2019ve been being patient about",
+          "reference": "a little thing called love crossing all my fingers letting my heart linger trying to get some help from up",
+          "generated": "the <UNK> of the <UNK> of the <UNK> <UNK> i got a lot of my life i got a lot"
+        },
+        {
+          "prompt": "stumble up the porch step you sat down in the",
+          "reference": "car only thirteen blocks across this town to get to where you are and that don\u2019t offer me much time",
+          "generated": "<UNK> i was <UNK> by the <UNK> of the <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "hey dont write yourself off yet its only in your",
+          "reference": "head you feel left out or looked down on just try your best try everything you can dont you worry",
+          "generated": "<UNK> and i can tell you i dont know what i dont know what i cant stop missing you dont"
+        },
+        {
+          "prompt": "i used to fly didnt matter where id been cause",
+          "reference": "id seen the sky i wanna tell you why but somehow i know i would break down and cry i",
+          "generated": "i got a lot of my life i can see the shade switch up my cup i wanna be your"
+        },
+        {
+          "prompt": "i walked through the door with you the air was",
+          "reference": "cold but something bout it felt like home somehow and i left my scarf there at your sisters house and",
+          "generated": "<UNK> and i was a star and i was a star i dont wanna be your superhero i know i"
+        },
+        {
+          "prompt": "you dont have to call me and say youre sorry",
+          "reference": "im already gone you dont have to call me and break my heart each time i try movin on oh",
+          "generated": "for you i dont know why you belong with me i dont know why you belong with me i dont"
+        },
+        {
+          "prompt": "were all bored were all so tired of everything we",
+          "reference": "wait for trains that just arent coming we show off our different scarlet letters trust me mine is better were",
+          "generated": "do is a good thing thats what you want to do it ah do you want me to do it"
+        },
+        {
+          "prompt": "i remember when we broke up the first time saying",
+          "reference": "this is it ive had enough cause like we hadnt seen each other in a month when you said you",
+          "generated": "i can tell you i know what i do is not a <UNK> i know what i do i do"
+        },
+        {
+          "prompt": "last christmas i gave you my heart but the very",
+          "reference": "next day you gave it away this year to save me from tears i will give it to someone special",
+          "generated": "<UNK> of the <UNK> of the <UNK> of the <UNK> of the <UNK> of the <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "i was scared of dentists and the dark i was",
+          "reference": "scared of pretty girls and starting conversations oh all my friends are turning green youre the magicians assistant in their",
+          "generated": "<UNK> and i was <UNK> by the <UNK> of the <UNK> i was <UNK> and i was <UNK> and i"
+        },
+        {
+          "prompt": "your little hands wrapped around my finger and its so",
+          "reference": "quiet in the world tonight your little eyelids flutter cause youre dreaming so i tuck you in turn on your",
+          "generated": "empty and i can tell you i know what you are is a <UNK> that i know you know you"
+        },
+        {
+          "prompt": "long were the nights when my days once revolved around",
+          "reference": "you counting my footsteps praying the floor wont fall through again my mother accused me of losing my mind but",
+          "generated": "you can see you and i know you know you know you know you know you know me nanananana you"
+        },
+        {
+          "prompt": "our secret moments in a crowded room they got no",
+          "reference": "idea about me and you there is an indentation in the shape of you made your mark on me a",
+          "generated": "<UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "you said i know when i said i need some",
+          "reference": "time need some space to think about all of this and you watched me go and i knew my words",
+          "generated": "<UNK> <UNK> i know i know i know i know all i know is i know all i know is"
+        },
+        {
+          "prompt": "fearless tour fearless tour setlist fearless tour costumes youre not",
+          "reference": "sorrywhat goes aroundcomes around speak now tour speak now tour setlist speak now tour costumes back to decemberapologizeyoure not sorry",
+          "generated": "<UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "should have been different but it wasnt different was it",
+          "reference": "same old story dear john and so long should have fit like a glove should have fit like a ring",
+          "generated": "i know what i was <UNK> by the <UNK> of the <UNK> i was <UNK> and i was <UNK> and"
+        },
+        {
+          "prompt": "one daybreak one heartache every onceuponatime that black dress happiness",
+          "reference": "bubble baths and quarter lines they mean so much to everyone but you count them up one by one clear",
+          "generated": "and <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "you shouldve been there shouldve burst through the door with",
+          "reference": "that baby im right here smile and it wouldve felt like a million little shining stars had just aligned and",
+          "generated": "the <UNK> of the <UNK> of the <UNK> of the <UNK> of the <UNK> of the <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "friday night beneath the stars in a field behind your",
+          "reference": "yard you and i are painting pictures in the sky and sometimes we dont say a thing just listen to",
+          "generated": "head full of dreams into a new car and a light a fire a fire a fire a fire a"
+        },
+        {
+          "prompt": "the drought was the very worst ohoh ohoh when the",
+          "reference": "flowers that wed grown together died of thirst it was months and months of back and forth ohoh ohoh youre",
+          "generated": "<UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        }
+      ]
+    },
+    "The Weeknd": {
+      "n_songs": 20,
+      "bleu": 0.0020203851698586796,
+      "rouge1_f": 0.07749999999999999,
+      "rougeL_f": 0.075,
+      "generations": [
+        {
+          "prompt": "yeah ive been tryna call ive been on my own",
+          "reference": "for long enough maybe you can show me how to love maybe im going through withdrawals you dont even have",
+          "generated": "im so im so im so im so im so im so im so im so im so im so"
+        },
+        {
+          "prompt": "canadian singer the weeknds fellow labelmate from xo records fellow",
+          "reference": "canadian rapper and record producer nav takes over this episode which is the eleventh episode of abels radio show memento",
+          "generated": "<UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "got my fancy clothes and the candles lit dinners getting",
+          "reference": "cold cant quite seem to sit i have been anxious all day ever since you called you called got the",
+          "generated": "<UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "you know im already here wherever you are baby for",
+          "reference": "you for you for you i dont hold it with you you sleeping on me get to the watch and",
+          "generated": "the <UNK> you can see the <UNK> of the <UNK> of the <UNK> of the <UNK> of the <UNK> <UNK>"
+        },
+        {
+          "prompt": "i had a vision a vision of my nails in",
+          "reference": "the kitchen scratchin counter tops i was screamin my back arched like a cat my position couldnt stop you were",
+          "generated": "the <UNK> of the <UNK> i got a <UNK> of a <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "young metro young metro young metro sheesh ayy ayy young",
+          "reference": "metro young metro never need a bitch im what a bitch need bitch need tryna find the one that can",
+          "generated": "nigga you know the whole thing is a nigga a nigga a nigga a nigga hit the best nigga fuck"
+        },
+        {
+          "prompt": "and now i know relationships my enemy so stay away",
+          "reference": "from me im warning you you try to fill the void with every man you meet cause youre upset with",
+          "generated": "i know you know what you are is you know what you are is a little bit a little bit"
+        },
+        {
+          "prompt": "im paying for all my fathers sins so imma thank",
+          "reference": "him for you imma thank him for you my serotonins gone a while ago girl its gone cause of you",
+          "generated": "you i know you know i know i know i know i know all i know all i know all"
+        },
+        {
+          "prompt": "im good im good im great know its been a",
+          "reference": "while now im mixin up the drank i just need a girl who gon really understand i just need a",
+          "generated": "prisoner to a <UNK> to the <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "simon garfunkel 7 oclock newssilent night dionne warwick a fellow",
+          "reference": "singersongwriter introduces the show and expresses her outrage on why the weeknd was not nominated for the grammy awards in",
+          "generated": "<UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "all alone she was livin in a world without an",
+          "reference": "end or beginnin baby girl was livin life for the feelin but i dont mind i dont mind oh and",
+          "generated": "<UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "your hesitation speaks to me louder than million words per",
+          "reference": "minute i was born to this life youre living in this game oh yeah said nothing will ever be ever",
+          "generated": "and the <UNK> of the <UNK> of the <UNK> of the <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "ive been mixin ive been sippin since i been 20",
+          "reference": "on that lean baby girl ive been poppin and ive been rollin since i was 17 ive been geekin on",
+          "generated": "on the <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "there comes a time in a mans life where he",
+          "reference": "must take responsibility for the choices he has made and there are certain things that he must do things that",
+          "generated": "was a song it was a fairytale a fairytale a fairytale a fairytale a fairytale a fairytale a whisper a"
+        },
+        {
+          "prompt": "ooh ahh ooh ahh ahh ohh yeah yeah ooh ahh",
+          "reference": "ahh why you rushing me baby its only us alone i dont want to die tonight baby so lemme sip",
+          "generated": "ooh yeah ooh yeah ooh yeah ooh yeah ooh yeah ooh yeah ooh yeah ooh yeah ooh yeah ooh yeah"
+        },
+        {
+          "prompt": "you are listening to the weeknd oh ohooh oh woah",
+          "reference": "oh woah oh oh they say my brain meltin and the only thing ill tell em is im livin for",
+          "generated": "oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh"
+        },
+        {
+          "prompt": "somebody told me it was pointless for me to come",
+          "reference": "back into your arms said you fucked another man finally i knew this day would come whoa ohoh cause i",
+          "generated": "over come on come on come on come on come on come on come on come on come on come"
+        },
+        {
+          "prompt": "oh ooh yeah ooh yeah ooh yeah ooh yeah nananana",
+          "reference": "nananana ooh yeah ooh yeah ooh yeah ooh yeah nananana nananana oh i usually love sleeping all alone alone this",
+          "generated": "yeah yeah yeah yeah yeah yeah yeah yeah yeah yeah yeah yeah yeah yeah yeah yeah yeah yeah yeah yeah"
+        },
+        {
+          "prompt": "the reasons why i cant have you are easy to",
+          "reference": "fix around or whatever makes you feel like you the baddest bitch around i know that your other man i",
+          "generated": "you and you know you know me nanananana you know me ohohoh you know me nanananana you know me ohohoh"
+        },
+        {
+          "prompt": "its time to go im ready for love this time",
+          "reference": "its love im ready for her everybody there wants you ready for love and ill decide that you need me",
+          "generated": "is flawless i know you know you know you know you know me nanananana you know me ohohoh you know"
+        }
+      ]
+    },
+    "overall": {
+      "bleu": 0.008734515738995542,
+      "n_songs": 100
+    }
+  },
+  "bilstm": {
+    "Coldplay": {
+      "n_songs": 20,
+      "bleu": 0.007380376511140286,
+      "rouge1_f": 0.1725,
+      "rougeL_f": 0.14250000000000002,
+      "generations": [
+        {
+          "prompt": "let me go boys let me go push my boat",
+          "reference": "from the highest cliff to the sea below rocks are waiting boys if rocks await swoop down from the sky",
+          "generated": "killed it like this shit its like a nigga what you wanna fuck with niggas on my nigga like a"
+        },
+        {
+          "prompt": "so i look in your direction but you pay me",
+          "reference": "no attention do you i know you dont listen to me cause you say you see straight through me dont",
+          "generated": "to listen to me and you are just for me you must never see you and me and me and"
+        },
+        {
+          "prompt": "its been seven hours and fifteen days since you took",
+          "reference": "your love away i go out every night and sleep all day since you took your love away since youve",
+          "generated": "me home i was <UNK> and i should not be the same girl and i know you i know you"
+        },
+        {
+          "prompt": "theres an old song coming on the radio overrun they",
+          "reference": "got us let the garbage grow tell the kids stop feeling for the refugees \u2018cause theyre not like you and",
+          "generated": "say i dont know why i do this shit i know i got to be unstoppable i know places i"
+        },
+        {
+          "prompt": "you see the world in black and white no color",
+          "reference": "or light you think youll never get it right but youre wrong you might the sky could fall could fall",
+          "generated": "and then you see you in a corner with a <UNK> in the club with a <UNK> <UNK> with a"
+        },
+        {
+          "prompt": "when i was a young boy i tried to listen",
+          "reference": "and i wanna feel like that little white shadows blink and miss them part of a system i am if",
+          "generated": "to the <UNK> i am a <UNK> i was <UNK> i was a lot of chicks and i dont know"
+        },
+        {
+          "prompt": "oh no i see a spider web is tangled up",
+          "reference": "with me and i lost my head and thought of all the stupid things id said oh no whats this",
+          "generated": "and i bet you follow me i bet you singin and regret that i could follow you follow you and"
+        },
+        {
+          "prompt": "earth angel earth angel will you be mine my darling",
+          "reference": "dear love you all the time im just a fool a fool in love with you earth angel earth angel",
+          "generated": "was a <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "under the great lone star try to work out where",
+          "reference": "you are in the silence of the sea i dont know where ive been in the future in the past",
+          "generated": "the hook is in the crowd will open up and the dawn and the sun go go and the devil"
+        },
+        {
+          "prompt": "call it magic call it true i call it magic",
+          "reference": "when im with you and i just got broken broken into two still i call it magic when im next",
+          "generated": "blood and <UNK> <UNK> <UNK> <UNK> <UNK> i was <UNK> <UNK> <UNK> <UNK> <UNK> i was on the <UNK> <UNK>"
+        },
+        {
+          "prompt": "what the world needs now is love sweet love no",
+          "reference": "not just for some but for everyone yeah the world needs now some love sweet love thats the only thing",
+          "generated": "mind what mind what you do what you do what you do what you do what you do what you"
+        },
+        {
+          "prompt": "the lights go out and i cant be saved tides",
+          "reference": "that i tried to swim against have brought me down upon my knees oh i beg i beg and plead",
+          "generated": "as much as much as much as i race and i wish you would be a minute i was broken"
+        },
+        {
+          "prompt": "woo hoo woo hoo woo hoo woo hoo woo hoo",
+          "reference": "woo hoo woo hoo woo hoo turn your magic on umi shed say everything you wants a dream away an",
+          "generated": "woo woo woo woo woo woo woo woo woo woo woo woo woo woo woo woo woo woo woo woo"
+        },
+        {
+          "prompt": "for a second i was in control i had it",
+          "reference": "once i lost it though and all along the fire below would rise and i wish you could have let",
+          "generated": "to me and i know that i can only be the same girl ill be your best girl dont you"
+        },
+        {
+          "prompt": "so you lost your trust and you never should have",
+          "reference": "and you never should have but dont break your back if you ever hear this but dont answer that cause",
+          "generated": "a lonely night baby i know i wanna see you baby i know you know i know i know you"
+        },
+        {
+          "prompt": "when she was just a girl she expected the world",
+          "reference": "but it flew away from her reach so she ran away in her sleep and dreamed of paraparaparadise paraparaparadise paraparaparadise",
+          "generated": "that she want to know that she wants to travel it all alone just like a boss new orleans and"
+        },
+        {
+          "prompt": "look at the stars look how they shine for you",
+          "reference": "and everything you do yeah they were all yellow i came along i wrote a song for you and all",
+          "generated": "look at the <UNK> cause im a nigga cause im trying to make you but i know you gon be"
+        },
+        {
+          "prompt": "oh they say people come say people go this particular",
+          "reference": "diamond was extra special and though you might be gone and the world may not know still i see you",
+          "generated": "you can see that we can be together and if you ever go to me and you can see me"
+        },
+        {
+          "prompt": "are you missing something looking for something tired of everything",
+          "reference": "searching and struggling are you worried about it do you wanna talk about it oh youre gonna get it right",
+          "generated": "of the moment of that days and i didnt know that youre the same girl i know that i know"
+        },
+        {
+          "prompt": "under the great north star try to work out where",
+          "reference": "you are in the silence of the sea i dont know where ill be in the future in the past",
+          "generated": "the hook is the next of the world will ever ever ever seen it i can feel the changes i"
+        }
+      ]
+    },
+    "Drake": {
+      "n_songs": 20,
+      "bleu": 0.0030404861512836083,
+      "rouge1_f": 0.1417857142857143,
+      "rougeL_f": 0.11714285714285713,
+      "generations": [
+        {
+          "prompt": "ddddo that i got friends with money and i got",
+          "reference": "money too so we put it together and let you pick what to do and then we do it young",
+          "generated": "em sweatin me on my own shit i got them bitches on my mind i got my mind in the"
+        },
+        {
+          "prompt": "its the ones that smoke blunts with ya see ya",
+          "reference": "picture now they wanna grab the guns and come and get ya its the ones that smoke blunts with ya",
+          "generated": "bish you bish ya bish you niggas <UNK> <UNK> and you can get it right now i see you niggas"
+        },
+        {
+          "prompt": "i can see it in your eyes youre angry regret",
+          "reference": "got shit on what youre feelin now mad cause he aint like me oh you mad cause nobody ever did",
+          "generated": "your <UNK> and your <UNK> is your <UNK> is your <UNK> is a <UNK> <UNK> and i dont know if"
+        },
+        {
+          "prompt": "since deleted i never commented on yeezus for my interview",
+          "reference": "portion of rolling stone they also took my cover from me last minute and ran the issue since deleted im",
+          "generated": "like a <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "young nigga preach preach preach preach preach preach preach young",
+          "reference": "nigga preach preach preach preach preach preach preach im in miami i need to call up miss cassidy my name",
+          "generated": "sins i dont sleep no more no more quite not much i dont i dont i dont i dont i"
+        },
+        {
+          "prompt": "i have to watch the road i swear that every",
+          "reference": "car that passes has you in it i can\u2019t believe we\u2019re finished my life is movin\u2019 fast the time will",
+          "generated": "day i had to be the first time i can feel the kind of ending you can say that i"
+        },
+        {
+          "prompt": "damn vo sounds like you got a lot of niggas",
+          "reference": "mad at you bruh guess thats what happens when uh you a rb diva tryna live a rappers life you",
+          "generated": "that we finna be here we dont give it a nigga dont you let it fall like a <UNK> <UNK>"
+        },
+        {
+          "prompt": "yo i wake up every morning shower gather my belongings",
+          "reference": "head to works i get some breakfast cause still a nigga yawning from the night before at the club i",
+          "generated": "as i am not a <UNK> i am not a <UNK> i had a <UNK> in the <UNK> and i"
+        },
+        {
+          "prompt": "sometimes i feel like lohan and hilary duff are the",
+          "reference": "only ones with enough to feel what im about to say in this song when they want you to be",
+          "generated": "reason i am not the <UNK> i am the one i can feel the <UNK> i can feel the one"
+        },
+        {
+          "prompt": "this the record that my backpack underground fans get to",
+          "reference": "skippin back back southern town fans get to tippin chasin fat stacks runnin down grands and submission i dont back",
+          "generated": "get smoked and get it over it aint nothin for the glocks for the glocks for the glocks for the"
+        },
+        {
+          "prompt": "uh yea get in my slick rick mode na mean",
+          "reference": "im a tell ya a story real quick look she got a saying theres no alice without the tin man",
+          "generated": "no one else ago is a <UNK> i am i got a <UNK> of a <UNK> <UNK> i got a"
+        },
+        {
+          "prompt": "im the man in my city like biggie so haters",
+          "reference": "they probably cant stand him shouldve been part of the opera the way that i play in the phantom this",
+          "generated": "i dont know where i am i am i got a <UNK> i got a lot of people that i"
+        },
+        {
+          "prompt": "okay i just got back from another label meeting and",
+          "reference": "i aint what they looking for i aint what they looking for i aint really atlanta i aint really brooklyn",
+          "generated": "i am one of the <UNK> and i dont know what to do with it i know i know i"
+        },
+        {
+          "prompt": "i gotta make it out or move quickly cant allow",
+          "reference": "the past to restrict me but this time around they wont skip me i am the last hope dont hesitate",
+          "generated": "it i dont even know i dont know if i do this shit i do this shit i do this"
+        },
+        {
+          "prompt": "things have been so crazy and hectic i shoulda gotten",
+          "reference": "back by now but you know how much i wanted to make it its probably better anyhow so if you",
+          "generated": "to be laughing for you and i know you know i know you know i know you know i know"
+        },
+        {
+          "prompt": "when a good thing goes bad its not the end",
+          "reference": "of the world its just the end of a world that you had with one girl and shes the reason",
+          "generated": "of my <UNK> as i am not the <UNK> i was a <UNK> and i know what i do is"
+        },
+        {
+          "prompt": "shits all good the deal got signed and my splits",
+          "reference": "all good and these haters pretending that its all good say that shit in person man i wish yall would",
+          "generated": "<UNK> <UNK> i am not a <UNK> i am a <UNK> i am a <UNK> <UNK> and <UNK> and <UNK>"
+        },
+        {
+          "prompt": "lady you say i stay in the house til four",
+          "reference": "we dont even go out no more its always the same eh always complainin its obvious baby i guess you",
+          "generated": "thousand shots i see that pussy and get it so i dont know where i do this shit is a"
+        },
+        {
+          "prompt": "saukrates intro they say we killin em all all all",
+          "reference": "all hip hops newest and youngest acquisition if this was you i wonder what youd do in that position try",
+          "generated": "my demons jeff you see the <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "ladies and gentlemen we are now broadcastin live from london",
+          "reference": "england back then it was me plus you we us two did every single thing that we must do you",
+          "generated": "vanished at the night now you aint talking about it for you you aint gotta lie to kick it so"
+        }
+      ]
+    },
+    "Kendrick Lamar": {
+      "n_songs": 20,
+      "bleu": 0.0030404861512836083,
+      "rouge1_f": 0.13737804878048782,
+      "rougeL_f": 0.12237804878048782,
+      "generations": [
+        {
+          "prompt": "uh oh yall know what it is uh its that",
+          "reference": "compton\u2014ish woo chevy lights women you like husslin nights yeah rollin dice gangsta rights hood advice right chevy lights women",
+          "generated": "i know its been the same girl girl i know you know i know you know i know you know"
+        },
+        {
+          "prompt": "these metamorphic supernatural forces dominate what i see a gemini",
+          "reference": "duality personalities always conflicted me oh but dont be scared of me girl i can explain i know its foreign",
+          "generated": "and i dont know where to go back to me and all the things that i do is like you"
+        },
+        {
+          "prompt": "alls my life i has to fight nigga alls my",
+          "reference": "life i\u2014 hard times like yah bad trips like yah nazareth im fucked up homie you fucked up but if",
+          "generated": "life i dont wanna fuck with me thats why i feel like i dont like you niggas and i dont"
+        },
+        {
+          "prompt": "i remember you was conflicted misusing your influence sometimes i",
+          "reference": "did the same woman moaning if these walls could talk if these walls could talk if these walls could talk",
+          "generated": "see the game would i would be the highest around me and ill still be the one to the sun"
+        },
+        {
+          "prompt": "nigga tell the world i\u2019m compton compton nigga i\u2019m compton",
+          "reference": "bigass condom motherfuck your problems make sure that you don\u2019t bring your man to my concert i want you to",
+          "generated": "i aint <UNK> with the <UNK> <UNK> <UNK> im a <UNK> <UNK> <UNK> <UNK> <UNK> i am kendrick lamar <UNK>"
+        },
+        {
+          "prompt": "its k dot uh yeah uh yeah i said philly",
+          "reference": "uh yeah uh yeah uh who say west coast niggas dont know anything about real hiphop im bout to give",
+          "generated": "i see em in my <UNK> i know that im on the <UNK> and i know what i am i"
+        },
+        {
+          "prompt": "im more focused see im nothing like you new the",
+          "reference": "front lines thinking they hot cause they homies said they was a few times which is too many times of",
+          "generated": "<UNK> is hot i dont want to see you with the <UNK> <UNK> <UNK> <UNK> <UNK> and i dont know"
+        },
+        {
+          "prompt": "when you see em what you tell em hi hater",
+          "reference": "hi hater when you see em what you tell em hi hater hi hater when you see em what you",
+          "generated": "you can see a bitch you can see the best with your friends about the best of the world dont"
+        },
+        {
+          "prompt": "parasites in my stomach keep me with a good feeling",
+          "reference": "yall gotta see how i\u2019m chillin once i park this luxury car hopping out feeling big as mutombo 20 on",
+          "generated": "like <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "the hardest thing for me to do is to get",
+          "reference": "you to know me within sixteen bars thats the hardest thing who is k dot a young nigga from compton",
+          "generated": "it back to me and i just wanna be stuck in a minute i can see it all i see"
+        },
+        {
+          "prompt": "kendrick got me breathing with dragons i crack the egg",
+          "reference": "on you bastard why you step to the master like you sick with this i really do this shit you",
+          "generated": "in your basket you bastard im marilyn manson with madness im sure to fuck with the denim <UNK> the <UNK>"
+        },
+        {
+          "prompt": "one two one two one two mm one two one",
+          "reference": "two one two one two turn the headphones up ali one two you mix with dre right hehehehehe turn the",
+          "generated": "two two two two two two new life is a new new new brand new brand new brand new brand"
+        },
+        {
+          "prompt": "kdot you know that hes hot i can do rhythm",
+          "reference": "hip hop i can do pop we talkin bout the black we talking bout the brown we talkin bout the",
+          "generated": "to get a <UNK> <UNK> <UNK> <UNK> <UNK> i am the one i got a <UNK> of a <UNK> <UNK>"
+        },
+        {
+          "prompt": "sometimes i want to leave sometimes i want to cry",
+          "reference": "sometimes i hate to bear the truth sometimes i want to lie sometimes i want to school the youth sometimes",
+          "generated": "thats only alone and thats just a star i just want to breathe i dont know how to hold it"
+        },
+        {
+          "prompt": "i know a lot of people that smile in my",
+          "reference": "face but talk behind my back every time im gone so when they call my number i dont never pick",
+          "generated": "ear and i am a <UNK> <UNK> and <UNK> and <UNK> and <UNK> and <UNK> and <UNK> <UNK> and all"
+        },
+        {
+          "prompt": "oh shit i need that i need that sloppy that",
+          "reference": "sloppy yo yo yo like a chevy in quicksand yeah that sloppy this feelin is unmatched this feelin is brought",
+          "generated": "i was <UNK> i am the one i got a <UNK> i said i dont know if i do this"
+        },
+        {
+          "prompt": "reporting live compton california the good kid im tired of",
+          "reference": "doing it the same way gotta flip it before i ruin it make it all make sense before you put",
+          "generated": "the woods tower my niggas is in the club and i aint tryna entertain it all my niggas niggas wanna"
+        },
+        {
+          "prompt": "you dont know what pain is you just fuck with",
+          "reference": "famous i dont know you i can tell your energy is dangerous you dont know how long it took to",
+          "generated": "me you gon be a nigga you can hear it up the <UNK> you can see you <UNK> you can"
+        },
+        {
+          "prompt": "blewell jeans moby dick stitching trigger finger itching to trouble",
+          "reference": "one of you niggas im daring one of you niggas to jump ima snatch you out pistol whip you then",
+          "generated": "<UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "these streets is jurassic cowards get asthmatic astronauts hover throughout",
+          "reference": "the atmosphere that the ghetto burb pull up on the curb whats up homie smoke a nigga then dip its",
+          "generated": "the game the <UNK> is the <UNK> <UNK> and <UNK> and <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        }
+      ]
+    },
+    "Taylor Swift": {
+      "n_songs": 20,
+      "bleu": 0.0026940166003239473,
+      "rouge1_f": 0.12469512195121954,
+      "rougeL_f": 0.09481707317073175,
+      "generations": [
+        {
+          "prompt": "i\u2019ve been counting days and i\u2019ve been being patient about",
+          "reference": "a little thing called love crossing all my fingers letting my heart linger trying to get some help from up",
+          "generated": "him as he was as he was having a dream of his <UNK> and he says he was just a"
+        },
+        {
+          "prompt": "stumble up the porch step you sat down in the",
+          "reference": "car only thirteen blocks across this town to get to where you are and that don\u2019t offer me much time",
+          "generated": "morning was the whole thing to the wild side of the world of the world where were ever going to"
+        },
+        {
+          "prompt": "hey dont write yourself off yet its only in your",
+          "reference": "head you feel left out or looked down on just try your best try everything you can dont you worry",
+          "generated": "soul and i dont know what you mean i dont know what you want to know what you wanna do"
+        },
+        {
+          "prompt": "i used to fly didnt matter where id been cause",
+          "reference": "id seen the sky i wanna tell you why but somehow i know i would break down and cry i",
+          "generated": "i was thinking to be <UNK> by the <UNK> and i dont know where to be <UNK> and i just"
+        },
+        {
+          "prompt": "i walked through the door with you the air was",
+          "reference": "cold but something bout it felt like home somehow and i left my scarf there at your sisters house and",
+          "generated": "falling from the sky pray for the day to the memories i know i know i know i know i"
+        },
+        {
+          "prompt": "you dont have to call me and say youre sorry",
+          "reference": "im already gone you dont have to call me and break my heart each time i try movin on oh",
+          "generated": "and i dont know if i was so much to me i dont know if i could tell you now"
+        },
+        {
+          "prompt": "were all bored were all so tired of everything we",
+          "reference": "wait for trains that just arent coming we show off our different scarlet letters trust me mine is better were",
+          "generated": "should be together together come back to come back to me and i dont know if i dont know if"
+        },
+        {
+          "prompt": "i remember when we broke up the first time saying",
+          "reference": "this is it ive had enough cause like we hadnt seen each other in a month when you said you",
+          "generated": "he was kind of being a <UNK> and <UNK> and <UNK> and <UNK> he says he says he was just"
+        },
+        {
+          "prompt": "last christmas i gave you my heart but the very",
+          "reference": "next day you gave it away this year to save me from tears i will give it to someone special",
+          "generated": "day i wake up with a <UNK> and i know places i know places i know places i know places"
+        },
+        {
+          "prompt": "i was scared of dentists and the dark i was",
+          "reference": "scared of pretty girls and starting conversations oh all my friends are turning green youre the magicians assistant in their",
+          "generated": "talking about the moment i was there in the bitterness and i was there in the middle of the night"
+        },
+        {
+          "prompt": "your little hands wrapped around my finger and its so",
+          "reference": "quiet in the world tonight your little eyelids flutter cause youre dreaming so i tuck you in turn on your",
+          "generated": "going to go back to nashville <UNK> to the bottom of the city and i aint got to tell them"
+        },
+        {
+          "prompt": "long were the nights when my days once revolved around",
+          "reference": "you counting my footsteps praying the floor wont fall through again my mother accused me of losing my mind but",
+          "generated": "me i know you know i know you know that im not a girl that i know you know i"
+        },
+        {
+          "prompt": "our secret moments in a crowded room they got no",
+          "reference": "idea about me and you there is an indentation in the shape of you made your mark on me a",
+          "generated": "wedding <UNK> to the <UNK> and i don\u2019t know what to do with it i know i got it all"
+        },
+        {
+          "prompt": "you said i know when i said i need some",
+          "reference": "time need some space to think about all of this and you watched me go and i knew my words",
+          "generated": "things that i was so scared of what you say i dont know why i do and i know what"
+        },
+        {
+          "prompt": "fearless tour fearless tour setlist fearless tour costumes youre not",
+          "reference": "sorrywhat goes aroundcomes around speak now tour speak now tour setlist speak now tour costumes back to decemberapologizeyoure not sorry",
+          "generated": "an honest hidden message for the most hidden message from the <UNK> saw me hidden message <UNK> hidden message you"
+        },
+        {
+          "prompt": "should have been different but it wasnt different was it",
+          "reference": "same old story dear john and so long should have fit like a glove should have fit like a ring",
+          "generated": "personal and you know i want to do it for ya own it own it own it own it own"
+        },
+        {
+          "prompt": "one daybreak one heartache every onceuponatime that black dress happiness",
+          "reference": "bubble baths and quarter lines they mean so much to everyone but you count them up one by one clear",
+          "generated": "hidden message you were <UNK> 5 hidden message you still have to be honest you were looking for you you"
+        },
+        {
+          "prompt": "you shouldve been there shouldve burst through the door with",
+          "reference": "that baby im right here smile and it wouldve felt like a million little shining stars had just aligned and",
+          "generated": "a <UNK> <UNK> and i shouldnt be <UNK> and i dont want to call it in the <UNK> i can"
+        },
+        {
+          "prompt": "friday night beneath the stars in a field behind your",
+          "reference": "yard you and i are painting pictures in the sky and sometimes we dont say a thing just listen to",
+          "generated": "eyes open up the fire fire in the crowd will smile again what goes will become the one i love"
+        },
+        {
+          "prompt": "the drought was the very worst ohoh ohoh when the",
+          "reference": "flowers that wed grown together died of thirst it was months and months of back and forth ohoh ohoh youre",
+          "generated": "world is wild i know i know i know i know i know i know i know i know places"
+        }
+      ]
+    },
+    "The Weeknd": {
+      "n_songs": 20,
+      "bleu": 0.002494174717700826,
+      "rouge1_f": 0.0925,
+      "rougeL_f": 0.07999999999999999,
+      "generations": [
+        {
+          "prompt": "yeah ive been tryna call ive been on my own",
+          "reference": "for long enough maybe you can show me how to love maybe im going through withdrawals you dont even have",
+          "generated": "soul and its been broken been gone and its been gone ive been gone ive been gone ive been gone"
+        },
+        {
+          "prompt": "canadian singer the weeknds fellow labelmate from xo records fellow",
+          "reference": "canadian rapper and record producer nav takes over this episode which is the eleventh episode of abels radio show memento",
+          "generated": "<UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "got my fancy clothes and the candles lit dinners getting",
+          "reference": "cold cant quite seem to sit i have been anxious all day ever since you called you called got the",
+          "generated": "heavy as the devil wanna be a false alarm false alarm hey hey hey false alarm hey hey hey hey"
+        },
+        {
+          "prompt": "you know im already here wherever you are baby for",
+          "reference": "you for you for you i dont hold it with you you sleeping on me get to the watch and",
+          "generated": "the other side of the night time i saw the walls i saw the walls i know the walls love"
+        },
+        {
+          "prompt": "i had a vision a vision of my nails in",
+          "reference": "the kitchen scratchin counter tops i was screamin my back arched like a cat my position couldnt stop you were",
+          "generated": "the <UNK> like a <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "young metro young metro young metro sheesh ayy ayy young",
+          "reference": "metro young metro never need a bitch im what a bitch need bitch need tryna find the one that can",
+          "generated": "nigga fly on my <UNK> like <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "and now i know relationships my enemy so stay away",
+          "reference": "from me im warning you you try to fill the void with every man you meet cause youre upset with",
+          "generated": "im a <UNK> and i dont know how much i can feel my love and i know how much i"
+        },
+        {
+          "prompt": "im paying for all my fathers sins so imma thank",
+          "reference": "him for you imma thank him for you my serotonins gone a while ago girl its gone cause of you",
+          "generated": "you when i go forwards again and ill be the same and i cant see you and i know i"
+        },
+        {
+          "prompt": "im good im good im great know its been a",
+          "reference": "while now im mixin up the drank i just need a girl who gon really understand i just need a",
+          "generated": "<UNK> <UNK> and i hope you know that im not doin it i dont know if i know you know"
+        },
+        {
+          "prompt": "simon garfunkel 7 oclock newssilent night dionne warwick a fellow",
+          "reference": "singersongwriter introduces the show and expresses her outrage on why the weeknd was not nominated for the grammy awards in",
+          "generated": "<UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>"
+        },
+        {
+          "prompt": "all alone she was livin in a world without an",
+          "reference": "end or beginnin baby girl was livin life for the feelin but i dont mind i dont mind oh and",
+          "generated": "<UNK> \u201ci was lying on the night she was the king of the <UNK> she was the <UNK> she said"
+        },
+        {
+          "prompt": "your hesitation speaks to me louder than million words per",
+          "reference": "minute i was born to this life youre living in this game oh yeah said nothing will ever be ever",
+          "generated": "jeans i hope you and i dont know if i dont know if i know you gon be the best"
+        },
+        {
+          "prompt": "ive been mixin ive been sippin since i been 20",
+          "reference": "on that lean baby girl ive been poppin and ive been rollin since i was 17 ive been geekin on",
+          "generated": "on my own hieroglyphs dont need a time of my team uhh i dont need you niggas that i need"
+        },
+        {
+          "prompt": "there comes a time in a mans life where he",
+          "reference": "must take responsibility for the choices he has made and there are certain things that he must do things that",
+          "generated": "was there was a fairytale there was a fairytale there was a fairytale there was a fairytale today was a"
+        },
+        {
+          "prompt": "ooh ahh ooh ahh ahh ohh yeah yeah ooh ahh",
+          "reference": "ahh why you rushing me baby its only us alone i dont want to die tonight baby so lemme sip",
+          "generated": "ooh yeah ooh yeah ooh yeah ooh yeah ooh yeah ooh yeah ooh yeah ooh yeah woahh yeah yeah yeah"
+        },
+        {
+          "prompt": "you are listening to the weeknd oh ohooh oh woah",
+          "reference": "oh woah oh oh they say my brain meltin and the only thing ill tell em is im livin for",
+          "generated": "<UNK> is the one to the one i love it but i know it aint no one else i dont"
+        },
+        {
+          "prompt": "somebody told me it was pointless for me to come",
+          "reference": "back into your arms said you fucked another man finally i knew this day would come whoa ohoh cause i",
+          "generated": "back to me and he was just a star but i just hope that you should know what i do"
+        },
+        {
+          "prompt": "oh ooh yeah ooh yeah ooh yeah ooh yeah nananana",
+          "reference": "nananana ooh yeah ooh yeah ooh yeah ooh yeah nananana nananana oh i usually love sleeping all alone alone this",
+          "generated": "ohohohohoh oh yeah uh yeah yeah yeah yeah yeah yeah yeah yeah yeahyeahyeah yeah yeah yeahyeahyeah yeah yeah yeahyeahyeah yeah"
+        },
+        {
+          "prompt": "the reasons why i cant have you are easy to",
+          "reference": "fix around or whatever makes you feel like you the baddest bitch around i know that your other man i",
+          "generated": "me and i know i know i know i know i know i know i know i know you know"
+        },
+        {
+          "prompt": "its time to go im ready for love this time",
+          "reference": "its love im ready for her everybody there wants you ready for love and ill decide that you need me",
+          "generated": "i feel it last time im the one i feel only i feel it i feel it when i feel"
+        }
+      ]
+    },
+    "overall": {
+      "bleu": 0.0025187508351984913,
+      "n_songs": 100
+    }
+  }
+}
