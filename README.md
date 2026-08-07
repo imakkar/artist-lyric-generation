@@ -139,6 +139,14 @@ pip install -r requirements.txt
 python src/build_dataset.py   # pulls + filters the lyric subset
 ```
 
+## Demo
+Generate an artist-conditioned lyric continuation from a trained model:
+```bash
+python src/generate_demo.py --artist drake --prompt "started from the bottom"
+python src/generate_demo.py --artist coldplay --prompt "lights will guide you home" --model bilstm --words 15
+```
+Or run with no arguments for an interactive prompt loop. Choose `--model lstm` (default) or `--model bilstm`.
+
 ## Status
 - [x] Artist roster locked (data-driven)
 - [x] Dataset filtered and cleaned (1,250 songs, 250/artist)
@@ -148,8 +156,8 @@ python src/build_dataset.py   # pulls + filters the lyric subset
 - [x] M3: BLEU/ROUGE evaluation (`src/eval_bleu_rouge.py`)
 - [x] M3: Auxiliary artist-conditioning classifier (`src/eval_artist_classifier.py`)
 - [x] M3: Vocabulary-size ablation study (`src/ablation_vocab_size.py`)
-- [x] M3: Report submitted and graded (100/100)
-- [x] M4: Final report, report figures (`src/make_report_charts.py`), and repo cleanup
+- [x] M3: Report submitted
+- [x] M4: Final report, report figures (`src/make_report_charts.py`), interactive generation demo (`src/generate_demo.py`), and repo cleanup
 - [ ] Transformer (GPT-2 small) fine-tuning — deliberately scoped as Future Work rather than built this semester (see Final Report)
 
 ## Milestone 3 Results Summary
