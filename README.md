@@ -7,9 +7,14 @@ styled to that artist. Stylistic control comes from prepending an
 artist-conditioning token (e.g. `<artist=drake>`) to every training
 sequence, so a single shared model learns to switch styles by tag.
 
-This repo covers **Milestone 2** of the project: the n-gram baseline and
-LSTM/BiLSTM sequence model. Transformer fine-tuning (GPT-2 small) is
-scoped for Milestone 3.
+This repo covers the full semester's technical work: the n-gram baseline,
+the LSTM/BiLSTM sequence model, and the evaluation suite built for it
+(BLEU/ROUGE, an auxiliary artist-recognition classifier, and a controlled
+vocabulary-size ablation study). A fine-tuned Transformer (GPT-2 small)
+was proposed as a third model but was deliberately not built this
+semester in favor of deeper evaluation of the two models that were —
+see the Final Report for the reasoning and a concrete plan for what that
+model would need to do differently.
 
 ## Data
 
@@ -96,22 +101,29 @@ artists (Kendrick Lamar, Coldplay) — a classic symptom of greedy
 here as a known limitation to revisit in M3 (e.g. via top-k/nucleus
 sampling) rather than something masked in the results.
 
-**BLEU / ROUGE and the auxiliary artist-conditioning classifier are
-scoped for M3**, evaluated against held-out same-artist lyrics.
+**BLEU / ROUGE and the auxiliary artist-conditioning classifier** were
+added in M3, evaluated against held-out same-artist lyrics.
 
 ## Methods
 
 | Model | Library | Role |
 |---|---|---|
 | N-gram (per-artist) | NLTK | Baseline |
-| LSTM / BiLSTM (artist-conditioned) | TensorFlow/Keras | M2 primary model |
-| GPT-2 small (fine-tuned, artist-conditioned) | Hugging Face Transformers | M3 |
+| LSTM / BiLSTM (artist-conditioned) | TensorFlow/Keras | Primary models, trained + fully evaluated |
+| GPT-2 small (fine-tuned, artist-conditioned) | Hugging Face Transformers | Not built — scoped as Future Work (see Final Report) |
 
 **Why this ladder:** each stage answers a different question about how much
 modeling capacity is needed to capture artist style. The n-gram baseline
 establishes a floor; the LSTM/BiLSTM tests whether learned distributed
-representations and longer context improve conditioning; the Transformer
-(M3) tests whether attention and pretraining meaningfully beat both.
+representations and longer context improve conditioning. A fine-tuned
+Transformer was the natural next rung, but rather than build it under
+time pressure I chose to spend the remaining time on deeper evaluation
+of the two models I already had (BLEU/ROUGE, an artist-recognition
+classifier, and a vocabulary-size ablation) — the Final Report's
+Conclusion and Future Work section uses those results to lay out
+specifically what a Transformer would need to do differently
+(subword/BPE tokenization, self-attention, pretraining) to be worth
+building.
 
 ## Repo structure
 ```
@@ -136,7 +148,9 @@ python src/build_dataset.py   # pulls + filters the lyric subset
 - [x] M3: BLEU/ROUGE evaluation (`src/eval_bleu_rouge.py`)
 - [x] M3: Auxiliary artist-conditioning classifier (`src/eval_artist_classifier.py`)
 - [x] M3: Vocabulary-size ablation study (`src/ablation_vocab_size.py`)
-- [ ] M4: Transformer (GPT-2 small) fine-tuning + final evaluation (next milestone)
+- [x] M3: Report submitted and graded (100/100)
+- [x] M4: Final report, report figures (`src/make_report_charts.py`), and repo cleanup
+- [ ] Transformer (GPT-2 small) fine-tuning — deliberately scoped as Future Work rather than built this semester (see Final Report)
 
 ## Milestone 3 Results Summary
 
@@ -154,3 +168,14 @@ effect on artist recognizability (improves 3 of 5 artists, hurts 2). Full
 methodology, error analysis, and discussion are in the Milestone 3 report
 (submitted separately as a PDF per course requirements, not included in
 this repo).
+
+## Milestone 4 — Final Report
+
+The final report (`Milestone_4_Final_Report.docx`, in the parent `Project/`
+folder) pulls together the full project arc: data pipeline, both models,
+the M3 evaluation suite, and a discussion of what worked, what didn't, and
+what a follow-on Transformer would need to do differently. The three
+comparison figures in that report (`results/fig1_perplexity.png`,
+`fig2_bleu_rouge.png`, `fig3_recognition_rate.png`) are generated directly
+from the saved result JSONs by `src/make_report_charts.py` — no numbers in
+the report or the charts are hand-entered.
